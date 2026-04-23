@@ -1,0 +1,16 @@
+{
+  "name": "blood-donation-project",
+  "version": "1.0.0",
+  "description": "Smart Blood Donation and Emergency Alert System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Sri Lakshmi Harshitha",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "mongoose": "^9.5.0"
+  }
+}
